@@ -40,35 +40,39 @@ EduPredict AI is an end-to-end Machine Learning web application that predicts st
 
 ## 📁 Project Structure
 ```text
-EduPredict_AI/
+EduPredict-AI/
 ├── .streamlit/
-│   └── config.toml            # Streamlit theme and browser defaults
+│   └── config.toml                   # Streamlit theme and browser defaults
 ├── data/
-│   ├── student-mat.csv        # UCI Math course records (395 rows, 33 columns)
-│   ├── student-por.csv        # UCI Portuguese course records (649 rows, 33 columns)
-│   └── student.txt            # Official UCI attribute descriptions
+│   ├── student-mat.csv               # UCI Math course records (395 rows, 33 columns)
+│   ├── student-por.csv               # UCI Portuguese course records (649 rows, 33 columns)
+│   └── student.txt                   # Official UCI attribute descriptions
+├── docs/
+│   └── EduPredict_AI_Project_Report.pdf  # Project report with real metrics & screenshots
 ├── models/
-│   ├── early_pipeline.pkl     # Trained Early Prediction pipeline (Random Forest)
-│   ├── midterm_pipeline.pkl   # Trained Mid-Semester pipeline (Gradient Boosting)
-│   ├── metrics.json           # Measured CV & test metrics + feature importances
-│   └── test_predictions.csv   # Held-out test predictions (210 unseen rows)
+│   ├── early_pipeline.pkl            # Trained Early Prediction pipeline (Random Forest)
+│   ├── midterm_pipeline.pkl          # Trained Mid-Semester pipeline (Gradient Boosting)
+│   ├── metrics.json                  # Measured CV & test metrics + feature importances
+│   └── test_predictions.csv          # Held-out test predictions (210 unseen rows)
 ├── src/
 │   ├── __init__.py
-│   ├── data_loader.py         # Downloads, loads, and summarizes UCI datasets
-│   ├── train_model.py         # Leakage-free training & evaluation for both modes
-│   └── advisor.py             # Input sanitization + personalized study advisor
-├── app.py                     # Streamlit analytics & prediction dashboard
-├── requirements.txt           # Project dependencies
-└── README.md                  # Project documentation
+│   ├── data_loader.py                # Downloads, loads, and summarizes UCI datasets
+│   ├── train_model.py                # Leakage-free training & evaluation for both modes
+│   └── advisor.py                    # Input sanitization + personalized study advisor
+├── .gitignore                        # Excludes .venv and Python cache files
+├── app.py                            # Streamlit analytics & prediction dashboard
+├── requirements.txt                  # Project dependencies
+└── README.md                         # Project documentation
 ```
 
 ---
 
 ## ⚙️ Installation & Setup
 
-1. **Navigate to the project directory**:
+1. **Clone the repository and navigate to the project directory**:
    ```powershell
-   cd c:\Users\hp\Desktop\EduPredict_AI
+   git clone https://github.com/khushbuchotara34/EduPredict-AI.git
+   cd EduPredict-AI
    ```
 
 2. **Create and activate a virtual environment** (recommended):
